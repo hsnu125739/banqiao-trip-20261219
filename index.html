@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>板橋半日約會手冊｜12/19 週六</title>
+<meta name="description" content="12/19 週六 14:00–18:00 板橋凱撒出發至高鐵板橋站：耶誕城散步、板橋放送所、府中老宅喝茶與高鐵健康外帶晚餐指南。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg-paper: #eef1f0;
+  --bg-surface: #ffffff;
+  --bg-tint-tea: #e6efea;
+  --bg-tint-rain: #e8eff5;
+  --bg-tint-warm: #f6ede0;
+  --ink-primary: #171d1b;
+  --ink-secondary: #434f4b;
+  --ink-muted: #616d69;
+  --accent-tea: #1f473a;
+  --accent-tea-hover: #153329;
+  --accent-amber: #9e5316;
+  --accent-rain: #2a4d66;
+  --border-subtle: #d8e0dd;
+  --border-strong: #bfcbc6;
+  --shadow-soft: 0 8px 24px -12px rgba(23, 29, 27, 0.12);
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --font-serif: 'Noto Serif TC', Georgia, serif;
+  --font-sans: 'Noto Sans TC', -apple-system, BlinkMacSystemFont, 'PingFang TC', sans-serif;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 72px;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-paper);
+  color: var(--ink-primary);
+  line-height: 1.72;
+  font-size: 15.5px;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: rgba(43, 74, 62, 0.18);
+  color: var(--ink-primary);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-tea);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* Sticky Top Nav */
+.site-nav {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: rgba(238, 241, 240, 0.92);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.nav-inner {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 10px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.nav-brand {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 0.96rem;
+  color: var(--ink-primary);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.nav-links::-webkit-scrollbar {
+  display: none;
+}
+
+.nav-links a {
+  color: var(--ink-secondary);
+  text-decoration: none;
+  font-size: 0.86rem;
+  font-weight: 500;
+  padding: 6px 10px;
+  border-radius: 999px;
+  white-space: nowrap;
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+.nav-links a:hover {
+  background: var(--bg-tint-tea);
+  color: var(--accent-tea);
+}
+
+/* Main Container */
+.page-wrap {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 28px 18px 64px;
+  animation: pageReveal 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes pageReveal {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Hero Masthead */
+.masthead {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 28px 26px 24px;
+  box-shadow: var(--shadow-soft);
+  margin-bottom: 24px;
+}
+
+.masthead-title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.55rem, 3.6vw, 2.05rem);
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+  color: var(--ink-primary);
+  text-wrap: balance;
+  margin-bottom: 10px;
+}
+
+.masthead-route {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  color: var(--ink-secondary);
+  font-size: 0.94rem;
+  margin-bottom: 20px;
+}
+
+.time-pill {
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  color: var(--accent-tea);
+  background: var(--bg-tint-tea);
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 0.86rem;
+}
+
+/* Brief Notes Grid */
+.brief-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.brief-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.brief-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+}
+
+.brief-text {
+  font-size: 0.88rem;
+  color: var(--ink-primary);
+  line-height: 1.55;
+}
+
+/* Section Headings */
+section {
+  margin-top: 38px;
+}
+
+.section-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border-strong);
+}
+
+h2 {
+  font-family: var(--font-serif);
+  font-size: 1.32rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--ink-primary);
+}
+
+.section-note {
+  font-size: 0.86rem;
+  color: var(--ink-muted);
+}
+
+/* Icons */
+.icon {
+  width: 15px;
+  height: 15px;
+  stroke: currentColor;
+  stroke-width: 1.75;
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex-shrink: 0;
+}
+
+/* Inline Map & Jump Links */
+a.map-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--accent-tea);
+  background: var(--bg-tint-tea);
+  border: 1px solid rgba(43, 74, 62, 0.22);
+  padding: 1px 8px 2px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.92em;
+  line-height: 1.45;
+  vertical-align: baseline;
+  transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
+}
+
+a.map-link:hover {
+  background: var(--accent-tea);
+  border-color: var(--accent-tea);
+  color: #fdfbf7;
+}
+
+a.jump-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--accent-amber);
+  background: var(--bg-tint-warm);
+  border: 1px solid rgba(156, 90, 31, 0.26);
+  padding: 2px 9px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 0.83rem;
+  font-weight: 600;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+a.jump-link:hover {
+  background: var(--accent-amber);
+  color: #fdfbf7;
+}
+
+/* Vertical Timeline */
+.timeline {
+  list-style: none;
+  position: relative;
+  padding-left: 20px;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 5px;
+  top: 10px;
+  bottom: 14px;
+  width: 1px;
+  background: var(--border-strong);
+}
+
+.tl-item {
+  position: relative;
+  display: grid;
+  grid-template-columns: 108px 1fr;
+  gap: 14px;
+  padding: 14px 0;
+  border-bottom: 1px dashed var(--border-subtle);
+}
+
+.tl-item:last-child {
+  border-bottom: none;
+}
+
+.tl-dot {
+  position: absolute;
+  left: -19px;
+  top: 21px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--bg-paper);
+  border: 2px solid var(--accent-tea);
+}
+
+.tl-item.is-highlight .tl-dot {
+  background: var(--accent-amber);
+  border-color: var(--accent-amber);
+}
+
+.tl-item.is-transit .tl-dot {
+  width: 7px;
+  height: 7px;
+  left: -18px;
+  top: 22px;
+  border-color: var(--ink-muted);
+}
+
+.tl-time {
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--ink-secondary);
+  padding-top: 2px;
+  white-space: nowrap;
+}
+
+.tl-content {
+  min-width: 0;
+}
+
+.tl-title {
+  font-weight: 600;
+  font-size: 0.98rem;
+  color: var(--ink-primary);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 4px;
+}
+
+.tl-desc {
+  font-size: 0.91rem;
+  color: var(--ink-secondary);
+  max-width: 64ch;
+}
+
+.tl-item.is-transit .tl-title {
+  font-weight: 500;
+  font-size: 0.93rem;
+  color: var(--ink-secondary);
+}
+
+/* Rain Plan Box */
+.rain-panel {
+  background: var(--bg-tint-rain);
+  border: 1px solid #cbd7e0;
+  border-radius: var(--radius-md);
+  padding: 18px 20px;
+}
+
+.rain-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  color: var(--accent-rain);
+  margin-bottom: 8px;
+  font-size: 0.98rem;
+}
+
+.rain-panel p {
+  font-size: 0.93rem;
+  color: #2c3e4c;
+  max-width: 68ch;
+}
+
+/* Place Recommendation List */
+.place-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.place-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 18px 20px;
+  box-shadow: 0 2px 10px -6px rgba(31, 28, 24, 0.08);
+}
+
+.place-card.is-primary {
+  border-color: rgba(43, 74, 62, 0.36);
+}
+
+.place-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.place-title-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.rank-tag {
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: var(--bg-tint-tea);
+  color: var(--accent-tea);
+}
+
+.rank-tag.is-secondary {
+  background: var(--bg-tint-warm);
+  color: var(--accent-amber);
+}
+
+.rank-tag.is-backup {
+  background: #ede9e0;
+  color: var(--ink-secondary);
+}
+
+.place-meta {
+  font-size: 0.84rem;
+  color: var(--ink-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.place-details {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.92rem;
+  color: var(--ink-secondary);
+}
+
+.place-details li strong {
+  color: var(--ink-primary);
+  font-weight: 600;
+}
+
+/* Footer */
+.site-footer {
+  margin-top: 48px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 0.84rem;
+  color: var(--ink-muted);
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .page-wrap {
+    padding: 18px 14px 48px;
+  }
+  .masthead {
+    padding: 20px 18px 18px;
+  }
+  .brief-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .tl-item {
+    grid-template-columns: 1fr;
+    gap: 4px;
+    padding: 12px 0;
+  }
+  .tl-dot {
+    top: 18px;
+  }
+  .tl-item.is-transit .tl-dot {
+    top: 19px;
+  }
+  .place-card {
+    padding: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .page-wrap { animation: none; }
+}
+
+@media print {
+  .site-nav { display: none; }
+  body { background: #fff; font-size: 13px; }
+  .page-wrap { padding: 0; max-width: 100%; }
+  .masthead, .place-card { box-shadow: none; break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+
+<nav class="site-nav" aria-label="章節導覽">
+  <div class="nav-inner">
+    <a href="#top" class="nav-brand">12/19 板橋約會</a>
+    <div class="nav-links">
+      <a href="#timeline">時間表</a>
+      <a href="#rain-plan">雨天備案</a>
+      <a href="#tea-spots">下午喝茶</a>
+      <a href="#dinner-takeout">高鐵晚餐</a>
+    </div>
+  </div>
+</nav>
+
+<main id="top" class="page-wrap">
+
+  <header class="masthead">
+    <h1 class="masthead-title">板橋半日約會手冊：耶誕城散步・板橋放送所・府中老宅喝茶</h1>
+    <div class="masthead-route">
+      <span class="time-pill">12/19 週六 14:00–18:00</span>
+      <span>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=板橋凱撒大飯店" target="_blank" rel="noopener" class="map-link">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg>
+          板橋凱撒大飯店
+        </a>
+        出發 →
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=高鐵板橋站" target="_blank" rel="noopener" class="map-link">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg>
+          高鐵板橋站
+        </a>
+        搭車（建議 17:40 前進站）
+      </span>
+    </div>
+
+    <div class="brief-grid">
+      <div class="brief-item">
+        <span class="brief-label">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14.5A4.5 4.5 0 0 1 8.5 10h.5A5.5 5.5 0 0 1 19.7 11.4 3.5 3.5 0 0 1 18.5 18H7a3 3 0 0 1-3-3.5z"/><path d="M9 21v-2m4 2v-2m4 2v-2"/></svg>
+          天氣與穿著
+        </span>
+        <span class="brief-text">下午至晚間轉局部短暫陣雨，白天 20–25°C、入夜轉涼 18–21°C；請帶摺疊傘與外套。</span>
+      </div>
+      <div class="brief-item">
+        <span class="brief-label">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v4m0 12v4M4.9 4.9l2.8 2.8m8.6 8.6 2.8 2.8M2 12h4m12 0h4M4.9 19.1l2.8-2.8m8.6-8.6 2.8-2.8"/></svg>
+          當日耶誕城
+        </span>
+        <span class="brief-text">主題「卡娜赫拉的小動物」，市民廣場 14:00 起有管樂嘉年華，<strong>17:30 首場點燈與 3D 光雕秀</strong>。</span>
+      </div>
+      <div class="brief-item">
+        <span class="brief-label">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14M9 17l-2 4m8-4 2 4M9 14h.01M15 14h.01"/></svg>
+          交通提醒
+        </span>
+        <span class="brief-text">15:00 起市民廣場周邊部分交管、市府周邊 YouBike 暫停；回程搭捷運板南線 1 站最穩。</span>
+      </div>
+    </div>
+  </header>
+
+  <section id="timeline" aria-labelledby="heading-timeline">
+    <div class="section-head">
+      <h2 id="heading-timeline">行程時間表</h2>
+      <span class="section-note">先散步消化，再進老宅喝茶，最後車站買晚餐</span>
+    </div>
+
+    <ol class="timeline">
+      <li class="tl-item is-transit">
+        <span class="tl-dot" aria-hidden="true"></span>
+        <div class="tl-time">14:00–14:10</div>
+        <div class="tl-content">
+          <div class="tl-title">
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=板橋凱撒大飯店" target="_blank" rel="noopener" class="map-link"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg>板橋凱撒大飯店</a>
+            →
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=萬坪都會公園+板橋" target="_blank" rel="noopener" class="map-link"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg>萬坪都會公園</a>
+          </div>
+          <p class="tl-desc">步行約 6 分鐘（445 公尺）。</p>
+        </div>
+      </li>
+
+      <li class="tl-item">
+        <span class="tl-dot" aria-hidden="true"></span>
+        <div class="tl-time">14:10–14:40</div>
+        <div class="tl-content">
+          <div class="tl-title">
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=萬坪都會公園+板橋" target="_blank" rel="noopener" class="map-link"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg>萬坪都會公園</a>
+            ＆
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=新北市市民廣場" target="_blank" rel="noopener" class="map-link"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg>新北市市民廣場</a>
+          </div>
+          <p class="tl-desc">飯後散步消化：逛「森林萌遊會」卡娜赫拉裝置與水池步道，順經市民廣場看巨型熱氣球主燈「萌幻飛行號」、聽一段管樂嘉年華現場演出。</p>
+        </div>
+      </li>
+
+      <li class="tl-item is-transit">
+        <span class="tl-dot" aria-hidden="true"></span>
+        <div class="tl-time">14:40–14:55</div>
+        <div class="tl-content">
+          <div class="tl-title">前往 <a href="https://www.google.com/maps/search/?api=1&amp;query=板橋放送所" target="_blank" rel="noopener" class="map-link"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg>板橋放送所</a></div>
+          <p class="tl-desc">步行約 14 分鐘（841 公尺）。</p>
+        </div>
+      </li>
+
+      <li class="tl-item">
+        <span class="tl-dot" aria-hidden="true"></span>
+        <div class="tl-time">14:55–15:25</div>
+        <div class="tl-content">
+          <div class="tl-title"><a href="https://www.google.com/maps/search/?api=1&amp;query=板橋放送所" target="_blank" rel="noopener" class="map-link"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg>板橋放送所</a> 綠地古蹟散步</div>
+          <p class="tl-desc">1930 年代日治白色洋樓古蹟與千坪草坪，人潮比市民廣場少很多；微雨可進免費的「板橋故事屋」參觀避雨（週六 11:00–17:00/18:00 開放）。</p>
+        </div>
+      </li>
+
+      <li class="tl-item is-transit">
+        <span class="tl-dot" aria-hidden="true"></span>
+        <div class="tl-time">15:25–15:40</div>
+        <div class="tl-content">
+          <div class="tl-title">前往下午喝茶地點</div>
+          <p class="tl-desc">至哩哉咖啡步行約 6 分鐘；至 Merci vielle 約 17 分鐘；至旭舊咖啡約 15 分鐘。</p>
+        </div>
+      </li>
+
+      <li class="tl-item is-highlight">
+        <span class="tl-dot" aria-hidden="true"></span>
+        <div class="tl-time">15:40–16:50</div>
+        <div class="tl-content">
+          <div class="tl-title">
+            下午喝茶（老宅空間）
+            <a href="#tea-spots" class="jump-link">查看三間順位 ↓</a>
+          </div>
+          <p class="tl-desc">第一順位 <a href="https://www.google.com/maps/search/?api=1&amp;query=哩哉咖啡+Uknowhere+Café" target="_blank" rel="noopener" class="map-link"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg>哩哉咖啡</a> ／ 第二順位 <a href="https://www.google.com/maps/search/?api=1&amp;query=Merci+vielle" target="_blank" rel="noopener" class="map-link"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg>Merci vielle</a> ／ 備選 <a href="https://www.google.com/maps/search/?api=1&amp;query=旭舊咖啡" target="_blank" rel="noopener" class="map-link"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg>旭舊咖啡</a>。</p>
+        </div>
+      </li>
+
+      <li class="tl-item is-transit">
+        <span class="tl-dot" aria-hidden="true"></span>
+        <div class="tl-time">16:50–17:05</div>
+        <div class="tl-content">
+          <div class="tl-title">返回 <a href="https://www.google.com/maps/search/?api=1&amp;query=板橋車站" target="_blank" rel="noopener" class="map-link"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg>板橋車站</a></div>
+          <p class="tl-desc">哩哉／Merci vielle 步行 6–7 分鐘至 <a href="https://www.google.com/maps/search/?api=1&amp;query=捷運府中站" target="_blank" rel="noopener" class="map-link"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg>捷運府中站</a> 搭板南線 1 站直達（約 2 分鐘）；若選旭舊咖啡，16:45 起身步行約 14 分鐘經大遠百回車站。</p>
+        </div>
+      </li>
+
+      <li class="tl-item is-highlight">
+        <span class="tl-dot" aria-hidden="true"></span>
+        <div class="tl-time">17:05–17:28</div>
+        <div class="tl-content">
+          <div class="tl-title">
+            採買高鐵外帶晚餐
+            <a href="#dinner-takeout" class="jump-link">查看外帶推薦 ↓</a>
+          </div>
+          <p class="tl-desc">於 <a href="https://www.google.com/maps/search/?api=1&amp;query=環球購物中心+板橋車站" target="_blank" rel="noopener" class="map-link"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg>環球購物中心 板橋車站</a> B1 購買高蔬菜、低油脂外帶餐點。</p>
+        </div>
+      </li>
+
+      <li class="tl-item">
+        <span class="tl-dot" aria-hidden="true"></span>
+        <div class="tl-time">17:28–17:38</div>
+        <div class="tl-content">
+          <div class="tl-title">（可選）<a href="https://www.google.com/maps/search/?api=1&amp;query=新北市市民廣場" target="_blank" rel="noopener" class="map-link"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg>新北市市民廣場</a> 看首場點燈</div>
+          <p class="tl-desc">17:30 準時亮燈＋5 分鐘 3D 光雕主燈秀（距車站步行約 4 分鐘）；若下雨或想早點休息可直接進站。</p>
+        </div>
+      </li>
+
+      <li class="tl-item">
+        <span class="tl-dot" aria-hidden="true"></span>
+        <div class="tl-time">17:40–18:00</div>
+        <div class="tl-content">
+          <div class="tl-title"><a href="https://www.google.com/maps/search/?api=1&amp;query=高鐵板橋站" target="_blank" rel="noopener" class="map-link"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg>高鐵板橋站</a> 進站搭車</div>
+          <p class="tl-desc">走地下連通道進高鐵閘門，從容上車享用晚餐。</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section id="rain-plan" aria-labelledby="heading-rain">
+    <div class="section-head">
+      <h2 id="heading-rain">雨天備案</h2>
+      <span class="section-note">下午陣雨變大時改走室內動線</span>
+    </div>
+
+    <div class="rain-panel">
+      <div class="rain-head">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 19a5 5 0 0 0 1.5-9.8A7 7 0 0 0 6 11a4 4 0 0 0 .5 8h11.5z"/></svg>
+        14:10–15:30 改走新板連通天橋與室內商場
+      </div>
+      <p>
+        從 <a href="https://www.google.com/maps/search/?api=1&amp;query=板橋凱撒大飯店" target="_blank" rel="noopener" class="map-link"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg>板橋凱撒大飯店</a> 走連通天橋／地下道直接逛
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=板橋大遠百" target="_blank" rel="noopener" class="map-link"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg>板橋大遠百</a> 或
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=誠品生活板橋店" target="_blank" rel="noopener" class="map-link"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg>誠品生活板橋店</a>，15:30 再搭 1 站捷運至
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=捷運府中站" target="_blank" rel="noopener" class="map-link"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg>捷運府中站</a> 步行進老宅喝茶（誠品生活板橋距哩哉咖啡步行僅約 3 分鐘）。
+      </p>
+    </div>
+  </section>
+
+  <section id="tea-spots" aria-labelledby="heading-tea">
+    <div class="section-head">
+      <h2 id="heading-tea">下午喝茶推薦</h2>
+      <span class="section-note">老宅空間，依隱私、安靜度與順路程度排序</span>
+    </div>
+
+    <div class="place-list">
+      <article class="place-card is-primary">
+        <div class="place-header">
+          <div class="place-title-group">
+            <span class="rank-tag">第一順位</span>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=哩哉咖啡+Uknowhere+Café" target="_blank" rel="noopener" class="map-link"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg>哩哉咖啡 Uknowhere Café</a>
+          </div>
+          <span class="place-meta">4.4 ★ · 板橋區公園街 52 巷 3 號</span>
+        </div>
+        <ul class="place-details">
+          <li><strong>動線最順：</strong>距 <a href="https://www.google.com/maps/search/?api=1&amp;query=板橋放送所" target="_blank" rel="noopener" class="map-link"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg>板橋放送所</a> 步行僅 6 分鐘；喝完步行 7 分鐘至捷運府中站搭 1 站回板橋車站。</li>
+          <li><strong>環境與預約：</strong>三層樓老宅，二樓角落有一處<strong>日式木拉門＋榻榻米座墊小和室</strong>（需脫鞋），為區內少數具實體拉門遮擋的座位。支援 inline 線上訂位（客滿限時 120 分鐘），建議提前私訊粉專確認 2 人能否保留和室區。</li>
+          <li><strong>點餐建議：</strong>各點茶飲或咖啡，甜點可視飽足度少量分食。</li>
+        </ul>
+      </article>
+
+      <article class="place-card">
+        <div class="place-header">
+          <div class="place-title-group">
+            <span class="rank-tag is-secondary">第二順位</span>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Merci+vielle" target="_blank" rel="noopener" class="map-link"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg>Merci vielle</a>
+          </div>
+          <span class="place-meta">4.5 ★ · 板橋區府中路 50 號 2 樓</span>
+        </div>
+        <ul class="place-details">
+          <li><strong>動線：</strong>距板橋放送所步行約 17 分鐘；喝完步行 6 分鐘至捷運府中站。</li>
+          <li><strong>週六營業與環境：</strong>13:00–22:00，現場候位（無訂位，客滿限時 2 小時）。古董老宅二樓、燈光昏黃沉穩，店內明確規範「輕聲細語」，無屏風隔間但氛圍極安靜低調。</li>
+          <li><strong>點餐建議：</strong>無糖茶飲／咖啡，搭少量吐司或甜點共享。</li>
+        </ul>
+      </article>
+
+      <article class="place-card">
+        <div class="place-header">
+          <div class="place-title-group">
+            <span class="rank-tag is-backup">備選</span>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=旭舊咖啡" target="_blank" rel="noopener" class="map-link"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg>旭舊咖啡</a>
+          </div>
+          <span class="place-meta">4.4 ★ · 板橋區中山路一段 206 巷 39 號</span>
+        </div>
+        <ul class="place-details">
+          <li><strong>動線（東側環狀）：</strong>距板橋放送所步行約 15 分鐘；回程不經府中站，建議 <strong>16:45 起身</strong>直接步行約 14 分鐘經 <a href="https://www.google.com/maps/search/?api=1&amp;query=板橋大遠百" target="_blank" rel="noopener" class="map-link"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg>板橋大遠百</a> 回板橋車站（雨勢大時可改搭短程計程車）。</li>
+          <li><strong>週六營業與環境：</strong>11:00–20:00，2 人僅現場候位（客滿限時 90 分鐘）。獨棟兩層樓老宅附庭院，二樓保留老屋原本的房間隔間牆（房內仍為多桌共用，非私人包廂）；週末人氣高、氣氛較熱鬧。</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="dinner-takeout" aria-labelledby="heading-dinner">
+    <div class="section-head">
+      <h2 id="heading-dinner">高鐵外帶晚餐推薦</h2>
+      <span class="section-note">皆位於環球購物中心板橋車站內，高蔬菜、低油脂、順路快取</span>
+    </div>
+
+    <div class="place-list">
+      <article class="place-card is-primary">
+        <div class="place-header">
+          <div class="place-title-group">
+            <span class="rank-tag">清爽蔬食首選</span>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=TG+蔬坊+The+Greenery+板橋車站店" target="_blank" rel="noopener" class="map-link"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg>TG 蔬坊 The Greenery 板橋車站店</a>
+          </div>
+          <span class="place-meta">4.5 ★ · 環球 B1 美食街 · 180–260 元/人</span>
+        </div>
+        <ul class="place-details">
+          <li><strong>特色：</strong>歐式盒裝沙拉與原型蔬食（藜麥、南瓜、烤蔬菜、綜合生菜等），依盒型任選 2–4 種配料，可搭烤雞或舒肥雞胸等低脂蛋白質；另有熱壓捲餅與濃湯。</li>
+          <li><strong>免排隊技巧：</strong>下午喝茶時可先透過 Global Mall 環球 Online 線上預訂快取，到站直接取餐。</li>
+        </ul>
+      </article>
+
+      <article class="place-card">
+        <div class="place-header">
+          <div class="place-title-group">
+            <span class="rank-tag is-secondary">熱食多菜首選</span>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=明德素食園+環球板橋店" target="_blank" rel="noopener" class="map-link"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg>明德素食園 環球板橋店</a>
+          </div>
+          <span class="place-meta">4.3 ★ · 環球 B1 美食街 · 150–230 元/人</span>
+        </div>
+        <ul class="place-details">
+          <li><strong>特色：</strong>熱炒時蔬、蒸煮根莖類與豆製品自助秤重外帶，完全熱食、想吃多少青菜自己夾，避開炸物區即可保持低脂。</li>
+        </ul>
+      </article>
+
+      <article class="place-card">
+        <div class="place-header">
+          <div class="place-title-group">
+            <span class="rank-tag is-backup">升級熱食備案</span>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=YAYOI+彌生軒+板橋車站店" target="_blank" rel="noopener" class="map-link"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg>YAYOI 彌生軒 板橋車站店</a>
+          </div>
+          <span class="place-meta">3.7 ★ · 環球 2F · 300–450 元/人</span>
+        </div>
+        <ul class="place-details">
+          <li><strong>特色：</strong>現做日式烤魚（鹽烤鯖魚／花魚）外帶便當配白飯與小菜；現點現烤需預留約 15 分鐘製作時間，建議提前致電預訂。</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <span>點擊任一地點標籤即可開啟 Google Maps 導航</span>
+    <span>2026.12.19 板橋半日行程</span>
+  </footer>
+
+</main>
+</body>
+</html>
